@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="light" name="color-scheme"/><title>From Intention to Intervention — Yixuan Shao</title><link href="../assets/style.css" rel="stylesheet"/></head><body class="reader" style="--accent:#245957"><header class="reader-header"><a aria-label="Back to portfolio" class="back" href="../index.html">← <span>Yixuan Shao</span></a><span class="reader-title">From Intention to Intervention</span><div class="reader-tools"><a class="reader-cv" href="../cv/index.html">CV</a><span aria-live="off" id="counter">01 / 04</span><span class="zoom-hint">Click to zoom</span></div><div aria-hidden="true" id="progress"></div></header><main aria-label="From Intention to Intervention portfolio" class="spreads"><figure class="spread" data-page="1" id="page-1"><button aria-label="Enlarge page 1" class="page-button" type="button"><img alt="From Intention to Intervention, original portfolio page 1 of 4. Select to enlarge." decoding="async" height="1839" loading="eager" src="page-01.webp" width="2600"/></button><figcaption class="sr-only">YIXUAN SHAO   /   DESIGN RESEARCH PORTFOLIO
+01
+FROM INTENTION TO INTERVENTION
+01 / 04
+DESIGN RESEARCH   /   HUMAN–AI COLLABORATION
+From Intention to Intervention
+Gaze, cursor behavior and the timing of assistance
+YIXUAN SHAO   ·   2026
+During the summer after my sophomore year, I helped teach hands-on
+design workshops for children at FabLab O in Shanghai. Explaining a
+technique was usually straightforward. Knowing when to step in was not.
+In a workshop, a pause can mean many things. A child might be stuck,
+testing an idea, or concentrating on a detail that is not visible to the teacher. I
+could ask a question, offer a demonstration, or stand back for another
+minute. None of those choices was automatically helpful. I became
+interested in what happens when a digital interface must make a similar
+decision using even less information about what someone is thinking.
+To explore this, I designed a browser-based set of visual reasoning puzzles.
+Each screen presents a three-by-three matrix with one tile missing and
+several possible answers. The puzzles give people opportunities to scan,
+compare, reconsider, and decide, without needing specialized subject
+knowledge. I wanted to investigate the moment between noticing apparent
+difficulty and offering assistance: could a system use gaze and cursor
+movements to respond without interrupting a user who was still thinking?
+The prototype combines two very different signals. A cursor is an intentional
+control, but it often rests while the eyes continue to examine a screen. Gaze
+estimation, in contrast, samples the direction of visual attention without
+requiring a click, but it is noisy: camera placement, lighting, movement and
+calibration can change the estimated point. The browser records the two
+streams separately, along with the timing of assistance cues. It does not
+provide a correct answer. Assistance is limited to degrees of guidance: a
+quiet visual suggestion, a cue toward a relevant region, or a structural hint
+about how to compare elements.
+FIG. 01   A simple matrix puzzle supplies a common visual task. Participants can search the grid
+or compare answer candidates without moving the pointer.
+During prototype testing, the first important limitation was not an inability to
+classify complicated behavior. It was the measurement itself. Calibration was
+more dependable near the center of the display than at its edges, and some
+screen regions were uncomfortable to look toward. A cursor might move
+across an option while the estimated gaze jumped to an unrelated location. If
+the interface treats every such mismatch as hesitation, it can create an
+interruption out of a tracking error.</figcaption></figure><figure class="spread" data-page="2" id="page-2"><button aria-label="Enlarge page 2" class="page-button" type="button"><img alt="From Intention to Intervention, original portfolio page 2 of 4. Select to enlarge." decoding="async" height="1839" loading="lazy" src="page-02.webp" width="2600"/></button><figcaption class="sr-only">YIXUAN SHAO   /   DESIGN RESEARCH PORTFOLIO
+02
+FROM INTENTION TO INTERVENTION
+02 / 04
+I began looking at sequences rather than isolated coordinates. Across a
+puzzle, two people might make the same final selection but reach it in
+visibly different ways. One examines rows in order, another repeatedly
+checks the missing cell against two candidate answers, and another
+wanders widely through the page. Some users move the cursor in broad,
+angular sweeps; others leave it almost motionless. The motion picture
+matters, but none of these strategies corresponds to a single psychological
+state.
+One recorded cursor trail was much less orderly than a conventional
+diagram. The pointer crossed between puzzle tiles and answer options in
+long, angular segments, sometimes passing beyond the main task area. It
+offered a record of hand movement, but not a direct explanation of what the
+person was considering. Placing this recorded path beside the larger
+comparison makes it clear how much irregularity can be lost when
+movements are reduced to a summary.
+FIG. 02   Twenty-four constructed gaze and cursor trajectories on a common coordinate system. Orange tracks cursor movement; teal marks estimated gaze positions. Illustrative analysis.
+The 24-session charts illustrate the analysis method using constructed trajectories rather than recorded participant measurements. The recorded cursor trail and classroom observations are separate project
+evidence.</figcaption></figure><figure class="spread" data-page="3" id="page-3"><button aria-label="Enlarge page 3" class="page-button" type="button"><img alt="From Intention to Intervention, original portfolio page 3 of 4. Select to enlarge." decoding="async" height="1839" loading="lazy" src="page-03.webp" width="2600"/></button><figcaption class="sr-only">YIXUAN SHAO   /   DESIGN RESEARCH PORTFOLIO
+03
+FROM INTENTION TO INTERVENTION
+03 / 04
+FIG. 03   Recorded cursor trail. Long, intersecting paths reveal movements that
+can disappear in simplified diagrams.
+FIG. 04   A working pattern vocabulary alongside a two-feature comparison of movement behavior. Illustrative
+analysis.
+The different paths suggest several distinct ways of approaching the same
+puzzle. Some move across rows systematically; others repeatedly return
+to two candidate answers, trace large diagonals across the screen, or
+leave the pointer almost motionless. What matters is not assigning each
+person a fixed label, but identifying moments of interaction. A single
+reader might scan methodically at first, switch to repeated comparison,
+and settle on an answer without moving the cursor. I wanted a way to
+preserve these shifts rather than compress them into one average
+trajectory.
+The first synthesis step is to turn continuous coordinates into quantities
+that can be compared. I treat the matrix, candidate answers and help panel
+as areas of interest (AOIs). From them I can estimate how often attention
+moves between the matrix and answer area, whether the cursor travels
+much farther than the gaze, and whether a user revisits the same region.
+Those features make it possible to compare a systematic scan with a long
+period of evaluation, without collapsing either into the label “confused”.
+I organized these behaviors into five broad movement patterns: row-by-
+row scanning, back-and-forth comparison, free exploration, stationary
+cursor, and cursor-guided reading. The categories overlap, and that is part
+of the point. A stationary cursor can accompany both deliberate reasoning
+and uncertainty; an angular cursor trail can reflect a hand movement
+rather than a change of mind. To distinguish these patterns, the analysis
+needs to compare shorter time windows within each trial, include tracking
+confidence, and check how consistently different coders assign the same
+label.
+The other half of the research concerns what happens when the interface
+reacts. An assistance panel is not an invisible addition to the task. As soon
+as it appears, it creates a new visual object that may attract attention
+regardless of whether the user wanted a hint. That means a gaze shift
+after the cue cannot simply be counted as the system having detected a
+need; it may be a direct consequence of the system changing the screen.</figcaption></figure><figure class="spread" data-page="4" id="page-4"><button aria-label="Enlarge page 4" class="page-button" type="button"><img alt="From Intention to Intervention, original portfolio page 4 of 4. Select to enlarge." decoding="async" height="1839" loading="lazy" src="page-04.webp" width="2600"/></button><figcaption class="sr-only">YIXUAN SHAO   /   DESIGN RESEARCH PORTFOLIO
+04
+FROM INTENTION TO INTERVENTION
+04 / 04
+FIG. 05   Gaze-density maps before and after a cue appears. The dashed region identifies the
+assistance panel. Illustrative analysis.
+This distinction can be made visible through event-aligned analysis. The relevant
+comparison separates samples before and after each assistance event and
+examines how quickly gaze enters the hint region, how long it stays there, how
+soon it returns to the puzzle, and whether cursor movement changes at the same
+time. A heatmap makes the spatial redistribution easier to see, while a timeline
+helps distinguish a brief involuntary glance from a longer shift of attention. The
+figure combines gaze density with an event-aligned timeline to make the
+relationship between where people look and when the interface intervenes easier
+to examine.
+FIG. 06   AOI attention over time around a cue event. Shaded range illustrates variation in estimated
+attention. Illustrative analysis.
+FIG. 07   A visible dwell target made a natural glance behave like an instruction: look here, and hold
+until the timer finishes.
+This is also why I changed my mind about a dwell progress indicator during testing.
+I originally used a visible frame and timer to communicate that an interaction could
+be triggered by sustained gaze. During testing, that feature encouraged conscious
+control of eye movement: the interface became something to watch and manage
+rather than a background observer. The act of measuring attention was changing
+how attention was allocated. It suggested that an intervention should be easy to
+ignore and, when possible, should not demand sustained fixation just to make the
+interface behave.
+A reader can investigate one small part of that distinction through the cursor
+exercise in the web version. Moving through a puzzle leaves a record of motion,
+including pauses and large sweeps, but the path does not reveal exactly what a
+person understood. The exercise records the current reader’s cursor only; it does
+not infer thought or claim to reproduce a calibrated eye tracker. Figure 3 shows a
+recorded cursor trail from prototype testing.
+The next iteration of the research needs to distinguish conditions that are easy to
+confuse. Faster completion is not necessarily better learning; revisiting an answer
+is not always difficulty; looking toward a cue does not show that a hint was wanted.
+I would therefore record the moment and level of each intervention, user
+responses to it, time spent in AOIs, gaze confidence, and participants’ own
+descriptions of the task. Only then could I evaluate whether a particular cue is
+helpful, mistimed, or intrusive.
+That question has appeared elsewhere in my work. Feedback can make a child’s
+home exercise more engaging, but also turn practice into pressure. A posture-
+sensing cushion may invite reflection, yet too frequent a reminder can take over
+someone’s attention. In this project the tension is visible moment by moment,
+because the same screen that observes behavior can immediately change it. The
+goal is not a system that always predicts what a user needs, but an interface that
+can act cautiously when the meaning of a signal is uncertain.</figcaption></figure></main><footer class="reader-footer"><a href="../index.html">← All projects</a><a href="../lipquest/index.html">Next: LipQuest →</a><a href="../cv/index.html">CV ↗</a></footer><dialog aria-label="Enlarged portfolio page" id="zoom"><div class="zoom-toolbar"><span id="zoom-label"></span><button aria-label="Zoom out" id="zoom-minus" type="button">−</button><button aria-label="Zoom in" id="zoom-plus" type="button">+</button><button id="zoom-close" type="button">Close ×</button></div><div id="zoom-scroll"><img alt="Enlarged original portfolio page" id="zoom-img"/></div></dialog><script src="../assets/reader.js"></script></body></html>
