@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="776" height="190" viewBox="0 0 776 190"><title>SHAO geometric wordmark</title><g fill="#202226" fill-rule="evenodd">
+<g transform="translate(88 95) rotate(-45)"><path d="M-80 0 A80 80 0 0 1 80 0Z" transform="translate(12 -2.5)"/><path d="M80 0 A80 80 0 0 1 -80 0Z" transform="translate(-12 2.5)"/></g>
+<path transform="translate(288 95)" d="M-80 -80H-2.5V-16A2.5 2.5 0 0 0 2.5 -16V-80H80V80H2.5V16A2.5 2.5 0 0 0 -2.5 16V80H-80Z"/>
+<path transform="translate(488 95)" d="M0 -80L80 80H2.5V32A2.5 2.5 0 0 0 -2.5 32V80H-80Z"/>
+<path fill="#F77516" transform="translate(688 95)" d="M0 -80A80 80 0 1 1 0 80A80 80 0 1 1 0 -80Z M-2.5 -26A2.5 2.5 0 0 1 2.5 -26V26A2.5 2.5 0 0 1 -2.5 26Z"/>
+</g></svg>
